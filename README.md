@@ -47,6 +47,8 @@
 
 
 
-
+<!--
 > [!NOTE]
 > Documento conforme ai requisiti di **formato aperto e leggibilità meccanica** previsti dall'Art. 5 della Direttiva (UE) 2019/1024 recepito dal D.Lgs. 36/2006.
+
+---!>
